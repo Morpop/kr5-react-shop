@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { useShop } from '../context/ShopContext';
 import { ProductList } from '../components/ProductList';
 import { CATEGORIES } from '../utils/productUtils';
+import { assetUrl } from '../utils/assetUrl';
 
 export function HomePage() {
   const { products, loading, error, reloadProducts } = useShop();
@@ -34,7 +35,7 @@ export function HomePage() {
             <p className="hero-showcase-card__tag">GOLDAnaBAlKE · Хит недели</p>
             <img
               className="hero-showcase-card__img"
-              src="/images/hero-setup-800.jpg"
+              src={assetUrl('images/hero-setup-800.jpg')}
               alt="Современное рабочее место с 4K-монитором, механической клавиатурой, беспроводной мышью и наушниками"
               width={800}
               height={533}

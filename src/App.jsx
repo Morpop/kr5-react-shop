@@ -15,7 +15,7 @@ import './App.css';
 export default function App() {
   return (
     <ShopProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <div className="app-shell">
           <a className="skip-link" href="#main-content">
             Перейти к основному содержимому

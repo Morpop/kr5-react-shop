@@ -138,7 +138,8 @@ kr5-react-shop/
 
 ## Опубликованная версия
 
-После публикации репозитория `kr5-react-shop` на GitHub / Vercel / Netlify ссылку можно указать здесь.
+- **Репозиторий GitHub:** https://github.com/Morpop/kr5-react-shop
+- **Живой сайт (GitHub Pages):** https://morpop.github.io/kr5-react-shop/
 
 ## Как проверить проект на защите
 

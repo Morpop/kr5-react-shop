@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useShop } from '../context/ShopContext';
+import { assetUrl } from '../utils/assetUrl';
 
 export function Header() {
   const { cartCount, favorites, theme, toggleTheme } = useShop();
@@ -21,7 +22,7 @@ export function Header() {
           <Link className="brand-link" to="/" onClick={() => setMenuOpen(false)}>
             <img
               className="brand-link__logo"
-              src="/images/dexter-stencil.png"
+              src={assetUrl('images/dexter-stencil.png')}
               alt="Логотип магазина GOLDAnaBAlKE"
               width={44}
               height={44}

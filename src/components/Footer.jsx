@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { assetUrl } from '../utils/assetUrl';
 
 export function Footer() {
   return (
@@ -9,7 +10,7 @@ export function Footer() {
             <Link className="footer-logo-row" to="/">
               <img
                 className="footer-logo-row__graphic"
-                src="/images/dexter-stencil.png"
+                src={assetUrl('images/dexter-stencil.png')}
                 alt="Логотип магазина GOLDAnaBAlKE"
                 width={48}
                 height={48}

@@ -1,10 +1,19 @@
-const PRODUCTS_ENDPOINT = '/products.json';
+import { assetUrl } from '../utils/assetUrl';
+
 const SIMULATED_DELAY_MS = 280;
 
 function wait(ms) {
   return new Promise((resolve) => {
     window.setTimeout(resolve, ms);
   });
+}
+
+function normalizeProduct(item) {
+  return {
+    ...item,
+    image: assetUrl(item.image),
+    imageLarge: assetUrl(item.imageLarge || item.image),
+  };
 }
 
 export async function getProducts(options = {}) {
@@ -15,7 +24,7 @@ export async function getProducts(options = {}) {
     throw new Error('Не удалось загрузить каталог товаров (демо-ошибка API). Попробуйте повторить загрузку.');
   }
 
-  const response = await fetch(PRODUCTS_ENDPOINT, {
+  const response = await fetch(assetUrl('products.json'), {
     signal,
     headers: { Accept: 'application/json' },
   });
@@ -29,7 +38,7 @@ export async function getProducts(options = {}) {
     throw new Error('Некорректный формат данных каталога.');
   }
 
-  return data;
+  return data.map(normalizeProduct);
 }
 
 export async function getProductById(productId, options = {}) {
