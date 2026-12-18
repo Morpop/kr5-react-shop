@@ -38,7 +38,7 @@ export function CartPage() {
     <section className="container section-block section-block--last" aria-labelledby="cart-title">
       <div className="section-header-split">
         <div>
-          <span className="eyebrow-tag">Состояние корзины · localStorage</span>
+          <span className="eyebrow-tag">Ваши покупки</span>
           <h1 className="page-h1" id="cart-title">
             Корзина покупок ({cartTotals.totalQty})
           </h1>

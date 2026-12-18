@@ -143,13 +143,13 @@ export function OrderPage() {
     <section className="container section-block section-block--last" aria-labelledby="order-title">
       <div className="order-two-col">
         <div className="order-info-col">
-          <span className="eyebrow-tag">Онлайн-заявка · Controlled Form</span>
+          <span className="eyebrow-tag">Онлайн-оформление покупки</span>
           <h1 className="page-h1" id="order-title">
-            Оформление заявки на покупку
+            Оформление заказа и заявки
           </h1>
           <p className="lead-paragraph">
-            Укажите контактные данные и интересующее устройство. Черновик автоматически сохраняется в{' '}
-            <code>localStorage</code> и очищается после успешной отправки.
+            Укажите контактные данные и интересующее устройство. Мы подтвердим наличие в магазине и
+            подготовим заказ к выдаче за 30 минут.
           </p>
 
           <div className="surface-card order-contact-card">
@@ -183,7 +183,7 @@ export function OrderPage() {
             value={form.name}
             onChange={handleFieldChange('name')}
             error={errors.name}
-            placeholder="Дмитрий Явдощук"
+            placeholder="Александр Иванов"
             required
           />
 
@@ -194,7 +194,7 @@ export function OrderPage() {
             value={form.email}
             onChange={handleFieldChange('email')}
             error={errors.email}
-            placeholder="student@example.ru"
+            placeholder="alex@example.ru"
             required
           />
 
@@ -280,7 +280,7 @@ export function OrderPage() {
               onClick={handleClearDraft}
               disabled={submitting}
             >
-              Очистить черновик
+              Очистить форму
             </button>
           </div>
         </form>

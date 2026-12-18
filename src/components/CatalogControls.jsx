@@ -15,8 +15,6 @@ export function CatalogControls({
   onMaxPriceChange,
   totalFound,
   onReset,
-  onSimulateError,
-  onReload,
 }) {
   return (
     <>
@@ -120,17 +118,7 @@ export function CatalogControls({
               Найдено: <strong>{totalFound}</strong>
             </span>
             <button type="button" className="btn-volt btn-volt--outline btn-volt--sm" onClick={onReset}>
-              Сбросить
-            </button>
-            <button type="button" className="btn-volt btn-volt--ghost btn-volt--sm" onClick={onReload}>
-              Обновить API
-            </button>
-            <button
-              type="button"
-              className="btn-volt btn-volt--ghost btn-volt--sm"
-              onClick={onSimulateError}
-            >
-              Тест ошибки
+              Сбросить фильтры
             </button>
           </div>
         </div>

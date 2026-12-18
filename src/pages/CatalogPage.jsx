@@ -57,12 +57,12 @@ export function CatalogPage() {
             Каталог техники GOLDAnaBAlKE
           </h1>
           <p className="lead-paragraph">
-            Живой поиск по названию, фильтрация по категориям и цене, сортировка, пагинация и
-            загрузка данных из API/mock-слоя <code>public/products.json</code>.
+            Выберите устройство по категории, диапазону цены или наличию. Все товары проходят
+            предпродажную проверку в нашем магазине в Москве и поставляются с официальной гарантией.
           </p>
         </div>
         <Link className="btn-volt btn-volt--primary" to="/order">
-          Оформить заявку
+          Оформить заказ
         </Link>
       </div>
 
@@ -99,8 +99,6 @@ export function CatalogPage() {
         }}
         totalFound={filteredProducts.length}
         onReset={resetFilters}
-        onReload={() => reloadProducts()}
-        onSimulateError={() => reloadProducts({ simulateError: true })}
       />
 
       <ProductList

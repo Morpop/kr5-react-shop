@@ -83,6 +83,8 @@ kr5-react-shop/
 | `/catalog` | `CatalogPage` | Каталог товаров с поиском, фильтрами, сортировкой и пагинацией |
 | `/catalog/:productId` | `ProductPage` | Подробная страница товара (`/catalog/1` — товар, `/catalog/999` — «Товар не найден») |
 | `/category/:categorySlug` | `CategoryPage` | Отдельная страница категории (`peripherals`, `audio`, `workstation`) |
+| `/about` | `AboutPage` | О магазине: демо-зона, показатели, преимущества, отзывы и FAQ |
+| `/contacts` | `ContactsPage` | Контакты, адреса магазинов в Москве, Яндекс.Карта и вопрос консультанту |
 | `/favorites` | `FavoritesPage` | Список избранных товаров из `localStorage` |
 | `/order` | `OrderPage` | Форма заявки на покупку с валидацией и историей заявок |
 | `/cart` | `CartPage` | Корзина покупок с изменением количества, скидкой за комплект и промокодами |

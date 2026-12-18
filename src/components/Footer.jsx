@@ -36,18 +36,18 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link className="footer-nav-link" to="/favorites">
-                  Избранное
+                <Link className="footer-nav-link" to="/about">
+                  О магазине
+                </Link>
+              </li>
+              <li>
+                <Link className="footer-nav-link" to="/contacts">
+                  Контакты
                 </Link>
               </li>
               <li>
                 <Link className="footer-nav-link" to="/order">
-                  Оформление заявки
-                </Link>
-              </li>
-              <li>
-                <Link className="footer-nav-link" to="/cart">
-                  Корзина
+                  Оформление заказа
                 </Link>
               </li>
             </ul>
@@ -75,7 +75,7 @@ export function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p className="footer-copyright">© 2026 Все права защищены · GOLDAnaBAlKE (КР №5 React SPA)</p>
+          <p className="footer-copyright">© 2026 Все права защищены</p>
         </div>
       </div>
     </footer>

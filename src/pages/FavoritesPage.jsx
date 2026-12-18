@@ -10,12 +10,12 @@ export function FavoritesPage() {
     <section className="container section-block section-block--last" aria-labelledby="fav-title">
       <div className="section-header-split">
         <div>
-          <span className="eyebrow-tag">Сохранённые устройства (localStorage)</span>
+          <span className="eyebrow-tag">Отложенные устройства</span>
           <h1 className="page-h1" id="fav-title">
             Избранное ({favProducts.length})
           </h1>
           <p className="lead-paragraph">
-            Товары, отмеченные сердечком в каталоге, сохраняются в браузере и остаются доступны после перезагрузки страницы.
+            Понравившиеся устройства из каталога GOLDAnaBAlKE всегда под рукой для быстрого сравнения и заказа.
           </p>
         </div>
         <Link className="btn-volt btn-volt--primary" to="/catalog">

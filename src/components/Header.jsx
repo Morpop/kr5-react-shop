@@ -10,9 +10,9 @@ export function Header() {
   const navItems = [
     { to: '/', label: 'Главная', end: true },
     { to: '/catalog', label: 'Каталог' },
-    { to: '/favorites', label: 'Избранное' },
-    { to: '/order', label: 'Заявка' },
-    { to: '/cart', label: 'Корзина' },
+    { to: '/about', label: 'О магазине' },
+    { to: '/contacts', label: 'Контакты' },
+    { to: '/order', label: 'Оформление заказа' },
   ];
 
   return (
@@ -29,7 +29,7 @@ export function Header() {
             />
             <span className="brand-link__text">
               <strong className="brand-link__name">GOLDAnaBAlKE</strong>
-              <span className="brand-link__sub">React SPA · Магазин техники и периферии</span>
+              <span className="brand-link__sub">Магазин компьютерной техники и периферии</span>
             </span>
           </Link>
           <p className="topbar__info">г. Москва, пр-т Вернадского, 78 · Ежедневно 09:00–21:00</p>

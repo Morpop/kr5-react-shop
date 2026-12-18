@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useShop } from '../context/ShopContext';
 import { ProductList } from '../components/ProductList';
-import { CATEGORIES } from '../utils/productUtils';
+import { SetupBuilder } from '../components/SetupBuilder';
 import { assetUrl } from '../utils/assetUrl';
 
 export function HomePage() {
@@ -13,26 +13,26 @@ export function HomePage() {
       <section className="hero-band" aria-labelledby="hero-title">
         <div className="container hero-grid">
           <div className="hero-copy">
-            <span className="eyebrow-tag">КР №5 · React + Vite SPA</span>
+            <span className="eyebrow-tag">Магазин компьютерной техники и периферии</span>
             <h1 className="hero-title" id="hero-title">
-              Собери свой продуктивный сетап в GOLDAnaBAlKE
+              Собери свой продуктивный сетап
             </h1>
             <p className="hero-lead">
-              Механические клавиатуры Hot-Swap, ультралёгкие мыши, студийные наушники с ANC и 4K-мониторы
-              с проверкой в магазине и официальной гарантией до 3 лет.
+              Механические клавиатуры, ультралёгкие беспроводные мыши, наушники с активным
+              шумоподавлением и 4K-мониторы с проверкой в магазине и официальной гарантией до 3 лет.
             </p>
             <div className="hero-cta-row">
               <Link className="btn-volt btn-volt--primary btn-volt--lg" to="/catalog">
-                Открыть каталог
+                Перейти в каталог
               </Link>
-              <Link className="btn-volt btn-volt--ghost-light btn-volt--lg" to="/order">
-                Оформить заявку
+              <Link className="btn-volt btn-volt--ghost-light btn-volt--lg" to="/about">
+                О магазине
               </Link>
             </div>
           </div>
 
           <div className="hero-showcase-card">
-            <p className="hero-showcase-card__tag">GOLDAnaBAlKE · Хит недели</p>
+            <p className="hero-showcase-card__tag">GOLDAnaBAlKE · хит продаж</p>
             <img
               className="hero-showcase-card__img"
               src={assetUrl('images/hero-setup-800.jpg')}
@@ -43,7 +43,7 @@ export function HomePage() {
             <div className="hero-showcase-card__foot">
               <div>
                 <span className="badge-pill badge-pill--violet">Официальная гарантия до 3 лет</span>
-                <p className="hero-showcase-card__sub">Самовывоз за 30 минут · пр-т Вернадского, 78</p>
+                <p className="hero-showcase-card__sub">Флагманская сборка · проверка в магазине</p>
               </div>
               <p className="hero-showcase-card__price">от 5 400 ₽</p>
             </div>
@@ -59,35 +59,57 @@ export function HomePage() {
               Техника под любую задачу
             </h2>
           </div>
-          <Link className="text-arrow-link" to="/catalog">
-            Смотреть все {products.length || 8} устройств
+          <Link className="text-arrow-link" to="/about">
+            Подробнее о магазине и гарантии
           </Link>
         </div>
 
         <div className="pillars-grid">
-          {CATEGORIES.filter((c) => c.id !== 'all').map((cat) => (
-            <article key={cat.id} className="pillar-card">
-              <span className="badge-pill badge-pill--violet">Категория</span>
-              <h3>{cat.label}</h3>
-              <p>{cat.description}</p>
-              <Link className="text-arrow-link" to={`/category/${cat.id}`}>
-                Перейти в раздел →
-              </Link>
-            </article>
-          ))}
+          <article className="pillar-card">
+            <span className="badge-pill badge-pill--violet">Ввод и контроль</span>
+            <h3>Клавиатуры и мыши</h3>
+            <p>
+              Механические клавиатуры с многослойной шумоизоляцией Hot-Swap и беспроводные мыши весом 54 грамма.
+            </p>
+            <Link className="text-arrow-link" to="/category/peripherals">
+              Смотреть периферию
+            </Link>
+          </article>
+
+          <article className="pillar-card">
+            <span className="badge-pill badge-pill--coral">Чистый звук</span>
+            <h3>Аудио и стриминг</h3>
+            <p>
+              Наушники с гибридным ANC до −42 дБ для полной концентрации и студийные USB/XLR-микрофоны для записи и звонков.
+            </p>
+            <Link className="text-arrow-link" to="/category/audio">
+              Выбрать аудио
+            </Link>
+          </article>
+
+          <article className="pillar-card">
+            <span className="badge-pill badge-pill--mint">Рабочая станция</span>
+            <h3>Мониторы и ноутбуки</h3>
+            <p>
+              Откалиброванные 27-дюймовые 4K IPS-мониторы с питанием по USB-C 90 Вт и лёгкие металлические OLED-ультрабуки.
+            </p>
+            <Link className="text-arrow-link" to="/category/workstation">
+              Собрать станцию
+            </Link>
+          </article>
         </div>
       </section>
 
       <section className="container section-block" aria-labelledby="featured-title">
         <div className="section-header-split">
           <div>
-            <span className="eyebrow-tag">Популярные устройства</span>
+            <span className="eyebrow-tag">Лидеры продаж</span>
             <h2 className="section-h2" id="featured-title">
-              Лидеры продаж недели
+              Популярные устройства недели
             </h2>
           </div>
           <Link className="btn-volt btn-volt--outline" to="/catalog">
-            Весь каталог
+            Открыть весь каталог
           </Link>
         </div>
 
@@ -99,23 +121,39 @@ export function HomePage() {
         />
       </section>
 
+      <section className="container section-block" aria-labelledby="builder-title">
+        <div className="section-header-split">
+          <div>
+            <span className="eyebrow-tag">Интерактивный конструктор</span>
+            <h2 className="section-h2" id="builder-title">
+              Конфигуратор рабочего сетапа с выгодой 10%
+            </h2>
+          </div>
+          <Link className="text-arrow-link" to="/catalog">
+            Смотреть все устройства
+          </Link>
+        </div>
+
+        <SetupBuilder />
+      </section>
+
       <section className="container section-block section-block--last" aria-labelledby="promo-title">
         <div className="cta-strip">
           <div>
             <h2 className="section-h2" id="promo-title">
-              Промокоды и скидка 10% за комплект в корзине
+              Промокоды и выгодная комплектация заказа
             </h2>
             <p className="muted-note">
-              Добавьте 2+ товара в корзину для автоматической скидки −10% и примените коды{' '}
-              <code>GOLD10</code>, <code>TECH15</code> или <code>SETUP3000</code>.
+              Используйте коды <code>GOLD10</code> (−10%), <code>TECH15</code> (−15%) или{' '}
+              <code>SETUP3000</code> (−3 000 ₽) при оформлении корзины.
             </p>
           </div>
           <div className="cta-strip__btns">
-            <Link className="btn-volt btn-volt--primary" to="/cart">
-              Перейти в корзину
+            <Link className="btn-volt btn-volt--primary" to="/order">
+              Оформить заказ
             </Link>
-            <Link className="btn-volt btn-volt--outline" to="/order">
-              Оставить заявку
+            <Link className="btn-volt btn-volt--outline" to="/contacts">
+              Адреса магазинов
             </Link>
           </div>
         </div>

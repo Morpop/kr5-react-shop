@@ -6,6 +6,8 @@ import { HomePage } from './pages/HomePage';
 import { CatalogPage } from './pages/CatalogPage';
 import { ProductPage } from './pages/ProductPage';
 import { CategoryPage } from './pages/CategoryPage';
+import { AboutPage } from './pages/AboutPage';
+import { ContactsPage } from './pages/ContactsPage';
 import { FavoritesPage } from './pages/FavoritesPage';
 import { OrderPage } from './pages/OrderPage';
 import { CartPage } from './pages/CartPage';
@@ -27,6 +29,8 @@ export default function App() {
               <Route path="/catalog" element={<CatalogPage />} />
               <Route path="/catalog/:productId" element={<ProductPage />} />
               <Route path="/category/:categorySlug" element={<CategoryPage />} />
+              <Route path="/about" element={<AboutPage />} />
+              <Route path="/contacts" element={<ContactsPage />} />
               <Route path="/favorites" element={<FavoritesPage />} />
               <Route path="/order" element={<OrderPage />} />
               <Route path="/cart" element={<CartPage />} />
